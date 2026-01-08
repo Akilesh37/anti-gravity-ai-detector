@@ -1,0 +1,23 @@
+# Core Dependencies
+opencv-python>=4.8.0
+numpy>=1.26.0
+flask==3.0.0
+flask-cors==4.0.0
+python-dotenv==1.0.0
+requests==2.31.0
+Pillow>=10.1.0
+
+# Blockchain & Web3
+web3==6.11.3
+
+# IPFS Integration
+ipfshttpclient>=0.8.0a2
+
+# Deep Learning (Vision Transformers)
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.35.0
+
+# Signal Processing (r-PPG)
+scipy>=1.11.0
+scikit-learn>=1.3.0

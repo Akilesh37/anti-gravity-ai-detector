@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anti-Gravity | Automated Deepfake Forensic & Control Framework</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">🛡️</span>
+                <h1>Anti-Gravity</h1>
+            </div>
+            <p class="tagline">Forensic Analysis • Chain-of-Custody • Automated Command & Control</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Upload Section -->
+            <section class="upload-section" id="uploadSection">
+                <div class="upload-box">
+                    <div class="upload-icon">📤</div>
+                    <h2>Upload Media for Verification</h2>
+                    <p>Drag & drop or click to select video/image</p>
+                    <input type="file" id="fileInput" accept="video/*,image/*" hidden>
+                    <button class="btn-primary" onclick="document.getElementById('fileInput').click()">
+                        Choose File
+                    </button>
+                    <div id="fileName" class="file-name"></div>
+                </div>
+
+                <div class="info-cards">
+                    <div class="info-card">
+                        <div class="card-icon">🔍</div>
+                        <h3>AI Detection</h3>
+                        <p>Multi-layer analysis using frequency domain and biological signals</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="card-icon">⛓️</div>
+                        <h3>Blockchain Verified</h3>
+                        <p>Results stored immutably on Polygon network</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="card-icon">⚡</div>
+                        <h3>Instant Results</h3>
+                        <p>Get authenticity score in seconds</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Analysis Section -->
+            <section class="analysis-section hidden" id="analysisSection">
+                <div class="progress-container">
+                    <h2>Analyzing Media...</h2>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressBar"></div>
+                    </div>
+                    <p id="progressText">Extracting frames...</p>
+                </div>
+            </section>
+
+            <!-- Results Section -->
+            <section class="results-section hidden" id="resultsSection">
+                <div class="results-container">
+                    <div class="score-display">
+                        <div class="score-circle" id="scoreCircle">
+                            <div class="score-value" id="scoreValue">--</div>
+                            <div class="score-label">Authenticity Score</div>
+                        </div>
+                        <div class="verdict" id="verdict"></div>
+                    </div>
+
+                    <div class="analysis-details">
+                        <h3>Analysis Breakdown</h3>
+                        <div class="detail-grid">
+                            <div class="detail-item">
+                                <span class="detail-label">Frequency Analysis:</span>
+                                <span class="detail-value" id="freqScore">--</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Biological Signals:</span>
+                                <span class="detail-value" id="bioScore">--</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Statistical Patterns:</span>
+                                <span class="detail-value" id="statScore">--</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Confidence Level:</span>
+                                <span class="detail-value" id="confidence">--</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Frames Analyzed:</span>
+                                <span class="detail-value" id="framesAnalyzed">--</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Content Hash:</span>
+                                <span class="detail-value hash" id="contentHash">--</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="blockchain-section">
+                        <h3>⛓️ Blockchain Registration</h3>
+                        <p class="blockchain-info">
+                            This result has been recorded on the blockchain for immutable verification.
+                        </p>
+                        <button class="btn-secondary" id="blockchainBtn" disabled>
+                            Register on Blockchain (Coming Soon)
+                        </button>
+                    </div>
+
+                    <div class="actions">
+                        <button class="btn-primary" onclick="resetApp()">
+                            Analyze Another File
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Error Section -->
+            <section class="error-section hidden" id="errorSection">
+                <div class="error-container">
+                    <div class="error-icon">⚠️</div>
+                    <h2>Analysis Failed</h2>
+                    <p id="errorMessage"></p>
+                    <button class="btn-primary" onclick="resetApp()">Try Again</button>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Powered by AI Detection + Blockchain Technology</p>
+            <p class="api-status">API: <span id="apiStatus" class="status-badge">Checking...</span></p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
